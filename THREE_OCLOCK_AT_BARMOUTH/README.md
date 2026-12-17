@@ -24,6 +24,8 @@ As the magnificent liner steams westward towards New York, Hafren and Harold mus
 
 ## Read the formatted edition
 
+**[📖 Illustrated edition (PDF)](Three_OClock_at_Barmouth_Illustrated.pdf)** — A5, 305 pages, with one AI-generated watercolor-style illustration for each chapter, a linked table of contents, and bookmarks. The original full-resolution artwork is in [illustrations/](illustrations/); the images are artistic interpretations rather than historical records.
+
 **[📖 Three O'Clock at Barmouth — typeset PDF](Three_OClock_at_Barmouth.pdf)** — A5 (148 × 210 mm), 285 pages: title page, contents, four parts with epigraphs, twenty chapters, and the Author's Note. Set in EB Garamond and Cormorant Garamond with a Great Vibes title, running heads, and a linked table of contents and PDF bookmarks.
 
 - [Single-file manuscript (Markdown)](Three_OClock_at_Barmouth_FULL.md)
@@ -35,6 +37,8 @@ To rebuild the PDF from the chapter files:
 ```bash
 cd pdf_assets && python3 build_pdf.py
 ```
+
+To rebuild the illustrated edition, install `reportlab`, `Pillow`, and `pyphen`, then run `python3 pdf_assets/build_illustrated_pdf.py` from this directory. This writes a separate PDF and page map; it does not change the original edition.
 
 ---
 
