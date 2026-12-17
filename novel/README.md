@@ -49,6 +49,7 @@ In March 1943, a German major of the supply column is carried into the Praski Ho
 
 ## Reading
 
+- `The-Cut-Between-Us.pdf` — the formatted edition: 6 x 9 inches, 255 pages, drop-cap openings, running heads, and a linked contents. Rebuild with `python tools/build_pdf.py` (needs `reportlab` and `pyphen`).
 - `full-novel.md` — the complete novel in one file (front matter, contents, all twenty chapters).
 - `chapters/chapter-01.md` … `chapter-20.md` — the chapters as individual files.
 

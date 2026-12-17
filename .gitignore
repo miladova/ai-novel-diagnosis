@@ -33,3 +33,8 @@ logs
 
 # TypeScript incremental build cache
 *.tsbuildinfo
+
+# local python venvs used for PDF tooling
+.venv*/
+__pycache__/
+*.pyc
